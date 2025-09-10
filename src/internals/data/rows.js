@@ -1,0 +1,276 @@
+// // export const rows = [
+// //   {
+// //     id: 1,
+// //     orderNumber: 'ORD001',
+// //     customerName: { en: 'Rahul Sharma', mr: 'राहुल शर्मा' },
+// //     product: { en: 'Laptop', mr: 'लॅपटॉप' },
+// //     quantity: 2,
+// //     total: 120000,
+// //     status: { en: 'Pending', mr: 'प्रलंबित' },
+// //     orderDate: '2025-09-10',
+// //   },
+// //   {
+// //     id: 2,
+// //     orderNumber: 'ORD002',
+// //     customerName: { en: 'Sneha Patil', mr: 'स्नेहा पाटील' },
+// //     product: { en: 'Mobile Phone', mr: 'मोबाईल फोन' },
+// //     quantity: 5,
+// //     total: 75000,
+// //     status: { en: 'Shipped', mr: 'पाठविले' },
+// //     orderDate: '2025-09-09',
+// //   },
+// //   {
+// //     id: 3,
+// //     orderNumber: 'ORD003',
+// //     customerName: { en: 'Amit Joshi', mr: 'अमित जोशी' },
+// //     product: { en: 'Headphones', mr: 'हेडफोन' },
+// //     quantity: 10,
+// //     total: 15000,
+// //     status: { en: 'Delivered', mr: 'वितरित' },
+// //     orderDate: '2025-09-08',
+// //   },
+// //   {
+// //     id: 4,
+// //     orderNumber: 'ORD004',
+// //     customerName: { en: 'Pooja Deshmukh', mr: 'पूजा देशमुख' },
+// //     product: { en: 'Keyboard', mr: 'कीबोर्ड' },
+// //     quantity: 3,
+// //     total: 4500,
+// //     status: { en: 'Cancelled', mr: 'रद्द केले' },
+// //     orderDate: '2025-09-07',
+// //   },
+// //   {
+// //     id: 5,
+// //     orderNumber: 'ORD005',
+// //     customerName: { en: 'Vikram Singh', mr: 'विक्रम सिंग' },
+// //     product: { en: 'Monitor', mr: 'मॉनिटर' },
+// //     quantity: 1,
+// //     total: 20000,
+// //     status: { en: 'Pending', mr: 'प्रलंबित' },
+// //     orderDate: '2025-09-06',
+// //   },
+// // ];
+
+// export const rows = [
+//   {
+//     id: 1,
+//     orderNumber: 'ORD001',
+//     customerName: { en: 'Rahul Sharma', mr: 'राहुल शर्मा' },
+//     product: { en: 'Laptop', mr: 'लॅपटॉप' },
+//     quantity: 2,
+//     total: 120000,
+//     status: { en: 'Pending', mr: 'प्रलंबित' },
+//     orderDate: '2025-09-10',
+//   },
+//   {
+//     id: 2,
+//     orderNumber: 'ORD002',
+//     customerName: { en: 'Sneha Patil', mr: 'स्नेहा पाटील' },
+//     product: { en: 'Mobile Phone', mr: 'मोबाईल फोन' },
+//     quantity: 5,
+//     total: 75000,
+//     status: { en: 'Shipped', mr: 'पाठविले' },
+//     orderDate: '2025-09-09',
+//   },
+//   {
+//     id: 3,
+//     orderNumber: 'ORD003',
+//     customerName: { en: 'Amit Joshi', mr: 'अमित जोशी' },
+//     product: { en: 'Headphones', mr: 'हेडफोन' },
+//     quantity: 10,
+//     total: 15000,
+//     status: { en: 'Delivered', mr: 'वितरित' },
+//     orderDate: '2025-09-08',
+//   },
+//   {
+//     id: 4,
+//     orderNumber: 'ORD004',
+//     customerName: { en: 'Pooja Deshmukh', mr: 'पूजा देशमुख' },
+//     product: { en: 'Keyboard', mr: 'कीबोर्ड' },
+//     quantity: 3,
+//     total: 4500,
+//     status: { en: 'Cancelled', mr: 'रद्द केले' },
+//     orderDate: '2025-09-07',
+//   },
+//   {
+//     id: 5,
+//     orderNumber: 'ORD005',
+//     customerName: { en: 'Vikram Singh', mr: 'विक्रम सिंग' },
+//     product: { en: 'Monitor', mr: 'मॉनिटर' },
+//     quantity: 1,
+//     total: 20000,
+//     status: { en: 'Pending', mr: 'प्रलंबित' },
+//     orderDate: '2025-09-06',
+//   },
+//   {
+//     id: 6,
+//     orderNumber: 'ORD006',
+//     customerName: { en: 'Anjali Kulkarni', mr: 'अंजली कुलकर्णी' },
+//     product: { en: 'Mouse', mr: 'माऊस' },
+//     quantity: 4,
+//     total: 2400,
+//     status: { en: 'Shipped', mr: 'पाठविले' },
+//     orderDate: '2025-09-05',
+//   },
+//   {
+//     id: 7,
+//     orderNumber: 'ORD007',
+//     customerName: { en: 'Ramesh Patil', mr: 'रामेश पाटील' },
+//     product: { en: 'Printer', mr: 'प्रिंटर' },
+//     quantity: 1,
+//     total: 15000,
+//     status: { en: 'Delivered', mr: 'वितरित' },
+//     orderDate: '2025-09-04',
+//   },
+//   {
+//     id: 8,
+//     orderNumber: 'ORD008',
+//     customerName: { en: 'Snehal More', mr: 'स्नेहल मोरे' },
+//     product: { en: 'Tablet', mr: 'टॅबलेट' },
+//     quantity: 3,
+//     total: 45000,
+//     status: { en: 'Pending', mr: 'प्रलंबित' },
+//     orderDate: '2025-09-03',
+//   },
+//   {
+//     id: 9,
+//     orderNumber: 'ORD009',
+//     customerName: { en: 'Manoj Joshi', mr: 'मनोज जोशी' },
+//     product: { en: 'Webcam', mr: 'वेबकॅम' },
+//     quantity: 6,
+//     total: 18000,
+//     status: { en: 'Shipped', mr: 'पाठविले' },
+//     orderDate: '2025-09-02',
+//   },
+//   {
+//     id: 10,
+//     orderNumber: 'ORD010',
+//     customerName: { en: 'Priti Sharma', mr: 'प्रीती शर्मा' },
+//     product: { en: 'Desk Lamp', mr: 'डेस्क लॅम्प' },
+//     quantity: 5,
+//     total: 5000,
+//     status: { en: 'Cancelled', mr: 'रद्द केले' },
+//     orderDate: '2025-09-01',
+//   },
+//   {
+//     id: 11,
+//     orderNumber: 'ORD011',
+//     customerName: { en: 'Suresh Deshmukh', mr: 'सुरेश देशमुख' },
+//     product: { en: 'Chair', mr: 'खुर्ची' },
+//     quantity: 2,
+//     total: 8000,
+//     status: { en: 'Delivered', mr: 'वितरित' },
+//     orderDate: '2025-08-31',
+//   },
+//   {
+//     id: 12,
+//     orderNumber: 'ORD012',
+//     customerName: { en: 'Ritika Patil', mr: 'ऋतिका पाटील' },
+//     product: { en: 'Desk', mr: 'डेस्क' },
+//     quantity: 1,
+//     total: 12000,
+//     status: { en: 'Pending', mr: 'प्रलंबित' },
+//     orderDate: '2025-08-30',
+//   },
+//   {
+//     id: 13,
+//     orderNumber: 'ORD013',
+//     customerName: { en: 'Vikas More', mr: 'विकास मोरे' },
+//     product: { en: 'Speakers', mr: 'स्पीकर्स' },
+//     quantity: 3,
+//     total: 9000,
+//     status: { en: 'Shipped', mr: 'पाठविले' },
+//     orderDate: '2025-08-29',
+//   },
+//   {
+//     id: 14,
+//     orderNumber: 'ORD014',
+//     customerName: { en: 'Neha Kulkarni', mr: 'नेहा कुलकर्णी' },
+//     product: { en: 'Router', mr: 'राऊटर' },
+//     quantity: 2,
+//     total: 6000,
+//     status: { en: 'Delivered', mr: 'वितरित' },
+//     orderDate: '2025-08-28',
+//   },
+//   {
+//     id: 15,
+//     orderNumber: 'ORD015',
+//     customerName: { en: 'Rajesh Singh', mr: 'राजेश सिंग' },
+//     product: { en: 'Hard Drive', mr: 'हार्ड ड्राईव्ह' },
+//     quantity: 4,
+//     total: 16000,
+//     status: { en: 'Pending', mr: 'प्रलंबित' },
+//     orderDate: '2025-08-27',
+//   },
+// ];
+
+export const rows = Array.from({ length: 50 }, (_, i) => {
+  const id = i + 1;
+  const orderNumber = `ORD${String(id).padStart(3, '0')}`;
+
+  // const customerNames = [
+  //   { en: 'Rahul Sharma', mr: 'राहुल शर्मा' },
+  //   { en: 'Sneha Patil', mr: 'स्नेहा पाटील' },
+  //   { en: 'Amit Joshi', mr: 'अमित जोशी' },
+  //   { en: 'Pooja Deshmukh', mr: 'पूजा देशमुख' },
+  //   { en: 'Vikram Singh', mr: 'विक्रम सिंग' },
+  //   { en: 'Anjali Kulkarni', mr: 'अंजली कुलकर्णी' },
+  //   { en: 'Ramesh Patil', mr: 'रामेश पाटील' },
+  //   { en: 'Snehal More', mr: 'स्नेहल मोरे' },
+  //   { en: 'Manoj Joshi', mr: 'मनोज जोशी' },
+  //   { en: 'Priti Sharma', mr: 'प्रीती शर्मा' },
+  // ];
+  const customers = [
+  { customerId: 1, en: 'Rahul Sharma', mr: 'राहुल शर्मा' },
+  { customerId: 2, en: 'Sneha Patil', mr: 'स्नेहा पाटील' },
+  { customerId: 3, en: 'Amit Joshi', mr: 'अमित जोशी' },
+  { customerId: 4, en: 'Pooja Deshmukh', mr: 'पूजा देशमुख' },
+  { customerId: 5, en: 'Vikram Singh', mr: 'विक्रम सिंग' },
+  { customerId: 6, en: 'Anjali Kulkarni', mr: 'अंजली कुलकर्णी' },
+  { customerId: 7, en: 'Ramesh Patil', mr: 'रामेश पाटील' },
+  { customerId: 8, en: 'Snehal More', mr: 'स्नेहल मोरे' },
+  { customerId: 9, en: 'Manoj Joshi', mr: 'मनोज जोशी' },
+  { customerId: 10, en: 'Priti Sharma', mr: 'प्रीती शर्मा' },
+];
+
+  const products = [
+    { en: 'Bread', mr: 'ब्रेड', type: 'Bakery' },
+    { en: 'Cake', mr: 'केक', type: 'Bakery' },
+    { en: 'Biscuits', mr: 'बिस्किट', type: 'Bakery' },
+    { en: 'Samosa', mr: 'समोसा', type: 'Namkeen' },
+    { en: 'Chivda', mr: 'चिवडा', type: 'Namkeen' },
+    { en: 'Bhujia', mr: 'भुजिया', type: 'Namkeen' },
+    { en: 'Milk', mr: 'दूध', type: 'Dairy' },
+    { en: 'Butter', mr: 'लोणचं', type: 'Dairy' },
+    { en: 'Cheese', mr: 'चीज', type: 'Dairy' },
+  ];
+
+  const statuses = [
+    { en: 'Pending', mr: 'प्रलंबित' },
+    { en: 'Ready to Dispatch', mr: 'पाठविण्यास तयार' },
+    { en: 'Delivered', mr: 'वितरित' },
+    { en: 'Cancelled', mr: 'रद्द केले' },
+    { en: 'Approved', mr: 'मंजूर' },
+  ];
+
+  // Random selections
+  // const customerName = customerNames[Math.floor(Math.random() * customerNames.length)];
+    const customer = customers[Math.floor(Math.random() * customers.length)];
+  const product = products[Math.floor(Math.random() * products.length)];
+  const quantity = Math.floor(Math.random() * 10) + 1;
+  const total = quantity * (Math.floor(Math.random() * 500) + 50);
+  const status = statuses[Math.floor(Math.random() * statuses.length)];
+  const orderDate = `2025-09-${String(10 - (i % 30)).padStart(2, '0')}`; // Dates spread
+
+  return {
+    id,
+    orderNumber,
+      customerId: customer.customerId, // Unique customer ID
+    customerName: customer,
+    product,
+    quantity,
+    total,
+    status,
+    orderDate,
+  };
+});
